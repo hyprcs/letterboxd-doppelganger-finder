@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letterboxd Doppelganger Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Letterboxd Doppelganger Finder</h1>
+            <p class="subtitle">Find your movie soulmates based on favorite films</p>
+        </header>
+        
+        <form id="searchForm" class="search-form">
+            <div class="form-group">
+                <p class="info-text">Enter up to four of your favorite movies to find Letterboxd users with the same taste.</p>
+                <div class="movie-inputs">
+                    <input type="text" id="movie1" placeholder="Favorite movie #1 (required)" required>
+                    <input type="text" id="movie2" placeholder="Favorite movie #2 (optional)">
+                    <input type="text" id="movie3" placeholder="Favorite movie #3 (optional)">
+                    <input type="text" id="movie4" placeholder="Favorite movie #4 (optional)">
+                </div>
+                <p class="tip">Tip: For movies with the same title, include the year in parentheses, like "The Lion King (2019)".</p>
+            </div>
+            <button type="submit">Find My Doppelgangers</button>
+            <p class="error-message" id="error">Please enter at least one movie title.</p>
+        </form>
+        
+        <div class="loading" id="loading">
+            <span class="loader"></span>
+            <p>Redirecting to Letterboxd...</p>
+        </div>
+        
+        <div class="example">
+            <h2 class="example-title">How it works</h2>
+            <p class="example-content">
+                This tool creates a Letterboxd search query using the <span class="highlight">fan:</span> syntax to find users who have the same movies in their favorites list.
+            </p>
+            <p class="example-content">
+                For example, searching for "Vanilla Sky" and "RoboCop" will find all users who have both films in their favorites. The more movies you add, the more specific your doppelganger search becomes.
+            </p>
+            <p class="example-content">
+                As mentioned in the Letterboxd blog: <em>"Though the chances of anyone sharing the exact same four favorites are slim, you can search for up to four films at once to find out."</em>
+            </p>
+        </div>
+        
+        <footer>
+            <p>Not affiliated with Letterboxd. Visit <a href="https://letterboxd.com" target="_blank">Letterboxd.com</a> for more.</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
